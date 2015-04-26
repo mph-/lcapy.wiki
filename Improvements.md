@@ -8,6 +8,7 @@ Core
 - Add means so that SymPy can display imaginary values using j.
 - Push inverse Laplace of rational functions into SymPy.
 - Extend SymPy's Laplace transform so lower limit is -epsilon, where epsilon tends to zero.  This will catch interesting events at t=0, such as Dirac deltas and Heaviside unit steps.
+
   >>> import sympy as sym
   >>> t = sym.symbols('t', real=True)
   >>> s = sym.symbols('s')
